@@ -1,0 +1,16 @@
+{
+  "dataset": "WIPO GII 2025 (pillars)",
+  "license": "CC-BY-4.0",
+  "extraction_date": "2025-11-29",
+  "columns": [
+    "Country",
+    "Institutions",
+    "Human_Capital_Research",
+    "Infrastructure",
+    "Market_Sophistication",
+    "Business_Sophistication",
+    "Knowledge_Technology_Outputs",
+    "Creative_Outputs"
+  ],
+  "sha256": "dfd7347cf6a8ac07cd79bd0c193b6089eec6d103c0807014240651cd7c212e78"
+}
